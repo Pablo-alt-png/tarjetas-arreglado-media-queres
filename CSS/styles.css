@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+
+:root {
+    --red: hsl(0, 78%, 62%);
+    --cyan: hsl(180, 62%, 55%);
+    --orange: hsl(34, 97%, 64%);
+    --blue: hsl(212, 86%, 64%);
+    --grey500: hsl(234, 12%, 34%);
+    --grey400: hsl(212, 6%, 44%);
+    --white: hsl(0, 0%, 100%);
+}
+
+.poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+
+body {
+    width: 375px;
+    margin: auto;
+}
+
+header {
+    display: block;
+    margin-inline: auto;
+    text-align: center;
+    width: 100%;
+}
+
+/**************************************************************************************************/
+
+.titulo {
+    font-size: 25px;
+    font-weight: 100;
+    color: var(--grey400);
+}
+.titulo1 {
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--grey500);
+}
+.texto {
+    /* width: 375px; */
+    color: var(--grey400);
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+/*************************************************************************************************/
+
+.tarjetas {
+    display: grid;
+    position: relative;
+    grid-template-columns: auto;
+    gap: 40px;
+}
+
+.titulos {
+    color: var(--grey500);
+    font-weight: 700;
+}
+.textos {
+    color: var(--grey400);
+}
+.conttarj {
+    padding: 20px;
+    box-sizing: border-box;
+}
+.imagenes {
+    position: relative;
+    width: 100px;
+    top: 40px;
+    left: 250px;
+}
+
+.t1, .t2, .t3, .t4 {
+    background-color: var(--white);
+    border-radius: 10px;
+    height: 280px;
+    box-shadow: 0 5px 10px var(--grey400);
+}   
+
+.t1 {
+    border-top: var(--cyan) solid 10px;
+}
+.t2 {
+    border-top: var(--red) solid 10px;
+}
+.t3 {
+    border-top: var(--orange)  solid 10px;
+}
+.t23 {
+    display: grid;
+    grid-template-columns: auto;
+    gap: 40px;
+}
+
+.t4 {
+    border-top: var(--blue) solid 10px;
+}
+/******************************************************************************************/
+
+@media (min-width: 1440px) {
+    .tarjetas {
+        grid-template-columns: auto auto auto;
+        align-items: center;
+         position: absolute;
+        left: 350px;
+    }
+
+    .t1, .t2, .t3, .t4 {
+        width: 400px;
+    }    
+    .t23 {
+        align-items: center;
+    }  
+}
